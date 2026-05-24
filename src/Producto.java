@@ -3,9 +3,9 @@
 public class Producto {
 
     //Creamos los atributos
-    private String nombreProducto;
-    private double precioProducto;
-    private int stock;
+    protected String nombreProducto;
+    protected double precioProducto;
+    protected int stock;
 
     //Creamos el constructor
     public Producto(String nombreProducto, double precioProducto, int stock){
